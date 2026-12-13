@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Build solution and run tests
-        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.4.0
 
   format:
     name: Check formatting
@@ -73,7 +73,7 @@ jobs:
         env:
           PROJECT_PATH: src/ThorstenSauter.AspNetCore.Authentication.DeviceBoundSessions/ThorstenSauter.AspNetCore.Authentication.DeviceBoundSessions.csproj
       - name: Pack without publishing
-        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.4.0
         with:
           project-path: 'src/ThorstenSauter.AspNetCore.Authentication.DeviceBoundSessions/ThorstenSauter.AspNetCore.Authentication.DeviceBoundSessions.csproj'
           publish: 'false'
